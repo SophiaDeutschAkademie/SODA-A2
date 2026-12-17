@@ -850,6 +850,9 @@ function sodaScrypt(pw, salt, N, r, p, dkLen, subtle) {
     '.rail,.scrim,[data-action="menu"]{display:none!important}',
     '.ex-layout{display:block!important}',
     '@media screen{html[data-device="pc"] #v-arb .paper,html[data-device="pc"] #v-arb .ab-tools-in{max-width:1080px!important}}',
+    /* Übungen 폭도 컴퓨터 화면에서 Explikation 과 같은 1080px 로 넓힌다. 칸 폭이 인라인 스타일(max-width 760px·800px)이라 그 칸을 골라 바꾼다.
+       800px 칸(본문·표지)은 좌우 안쪽 여백 20px 가 있어 1120px 로 두면 안쪽 폭이 1080px 가 된다 */
+    '@media screen{html[data-device="pc"] #v-ueb [style*="max-width: 760px"]{max-width:1080px!important}html[data-device="pc"] #v-ueb [style*="max-width: 800px"]{max-width:1120px!important}}',
     'html[data-device="phone"] .plan-grid{grid-template-columns:1fr!important}',
     'html[data-device="phone"] [style*="padding: 32px 20px 48px"]{padding:14px 12px 40px!important}',
     'html[data-device="phone"] [style*="padding: 22px 28px 28px"]{padding:20px 16px 26px!important}',
